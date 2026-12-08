@@ -712,7 +712,7 @@ wheels = [
 
 [[package]]
 name = "netbox-interface-name-rules"
-version = "1.10.3"
+version = "1.10.4"
 source = { editable = "." }
 dependencies = [
     { name = "google-re2" },
