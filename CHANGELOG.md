@@ -6,6 +6,95 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- version list -->
 
+## v1.10.4 (2026-12-08)
+
+### Bug Fixes
+
+- **docs**: Keep the colors of the last page in the GIF palette
+  ([`2412bb1`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/2412bb106e88d7e42f04425e48d8186f64669c70))
+
+### Chores
+
+- **deps**: Bump astral-sh/setup-uv
+  ([`b70ebb6`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/b70ebb6f8d51ae92a50911c92840dd0bbc6d75f5))
+
+- **deps**: Bump filelock
+  ([`a779848`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/a77984893751e38cdeca00a20602f60cf6f62295))
+
+- **deps**: Bump postgres from 18 to 19 in /.devcontainer
+  ([`151bf95`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/151bf957fe5a7c7d84e79dc9c6bd6e470ececc38))
+
+- **deps**: Bump the github-actions group across 1 directory with 4 updates
+  ([`78930d5`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/78930d5e03c868d968de4bc7dc3cc07188635cdd))
+
+- **deps**: Bump the github-actions group with 3 updates
+  ([`cd8466e`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/cd8466e4c616caee66105e74aca43b35a0fd9d86))
+
+- **deps**: Bump the pip group across 1 directory with 3 updates
+  ([`e7be48b`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/e7be48b09cf6ecd8da20d055faf137ca80a38be6))
+
+- **deps**: Bump the pre-commit group with 2 updates
+  ([`592be0f`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/592be0f56152d7b352837360bf7f17fbff0e45ca))
+
+- **deps**: Bump the pre-commit group with 2 updates
+  ([`f56d3b6`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/f56d3b67b8af4d4f98aba0ea06ba1eb9c13b3d5e))
+
+- **deps-dev**: Bump django from 6.1.2 to 6.1.3
+  ([`6564e3a`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/6564e3aa1da7ca5b7a040f5a36ed5b2376f3ff5b))
+
+- **deps-dev**: Bump imageio-ffmpeg from 0.7.0 to 0.8.1
+  ([`aa11b6a`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/aa11b6aafeba0ff758855d8e2e1a3af2ee5c4108))
+
+- **deps-dev**: Bump markdown-it-py from 4.0.0 to 4.2.0
+  ([`cbfd152`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/cbfd152d8f71145e88488d00cc46a5977e8ae9ba))
+
+- **deps-dev**: Bump markdown-it-py from 4.2.0 to 4.3.0
+  ([`efdda70`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/efdda706287cec106fc667f278bc2d0c945d6f8f))
+
+- **deps-dev**: Bump mkdocs-material from 9.7.7 to 9.8.0
+  ([`02ce49b`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/02ce49b306f2fe6a737cc8c0aa7ec539d5293c83))
+
+- **deps-dev**: Bump mkdocs-material from 9.8.0 to 9.8.1
+  ([`c6d1bc8`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/c6d1bc81f97984522267fe2646b4945bd494a607))
+
+- **deps-dev**: Bump mkdocs-material from 9.8.1 to 9.8.2
+  ([`2e89e45`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/2e89e456e68a397cdf9fad33c1240a14e02e00ae))
+
+- **deps-dev**: Bump netboxlabs-netbox-branching from 1.2.2 to 1.2.3
+  ([`b014b58`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/b014b58f259110da578a867eb6e26dab33ee3b51))
+
+- **deps-dev**: Bump numpy from 2.5.4 to 2.5.5
+  ([`591fe79`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/591fe7988a34b2524bfa76400306cbbb5e98e06c))
+
+- **deps-dev**: Bump playwright from 1.64.0 to 1.64.1
+  ([`d35d813`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/d35d8136fce940f6cbe614e07527d8bba9b66484))
+
+- **deps-dev**: Bump playwright from 1.64.1 to 1.65.2
+  ([`feb8051`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/feb8051b762c7118a4973ddc7d80c085cb722b44))
+
+- **deps-dev**: Bump pytest from 9.1.1 to 9.2.0
+  ([`10db2db`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/10db2db7fbb00cbbafa266ad6e74f363aad1c356))
+
+- **deps-dev**: Bump reuse from 6.2.0 to 6.3.0
+  ([`7688791`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/768879191719ff9dd0e99c5009e26f2e5f4bd209))
+
+- **deps-dev**: Bump ruff from 0.17.1 to 0.17.3
+  ([`16b9efe`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/16b9efe1a3bb83d2479c47a41f289b25e483b1a7))
+
+### Continuous Integration
+
+- Call the reusable workflows with the self-repository syntax
+  ([`505e3f1`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/505e3f1906557688c5cd52371a90d8245a3154fe))
+
+- **deps**: Update the pre-commit hooks with Dependabot
+  ([`62d8b54`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/62d8b54820f8ca9211713b459010652facfe0b0f))
+
+### Testing
+
+- **branching**: Let the real branch tests decide netbox-branching compatibility
+  ([`f5336ad`](https://github.com/marcinpsk/netbox-InterfaceNameRules-plugin/commit/f5336ad6a30e962bedd635c161000300f6a01dbd))
+
+
 ## v1.10.3 (2026-11-01)
 
 ### Bug Fixes
