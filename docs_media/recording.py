@@ -136,8 +136,9 @@ def _gif(trim: tuple[str | Path, ...], poster: Path, gif: Path) -> None:
         changed = np.abs(frames[index].astype(np.int16) - frames[index - 1]).max(axis=2) > GIF_HOLD
         if changed.mean() <= GIF_NEW_PAGE:
             frames[index] = np.where(changed[..., None], frames[index], frames[index - 1])
+    # stats_mode=diff counts the color that a pixel had before it changed, so it loses the colors of the last page.
     palette = (
-        f"split[a][b];[a]palettegen=max_colors={GIF_COLORS}:stats_mode=diff[p];"
+        f"split[a][b];[a]palettegen=max_colors={GIF_COLORS}:stats_mode=full[p];"
         "[b][p]paletteuse=dither=none:diff_mode=rectangle"
     )
     raw_input = ("-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{size[0]}x{size[1]}", "-r", str(GIF_FPS), "-i", "-")
