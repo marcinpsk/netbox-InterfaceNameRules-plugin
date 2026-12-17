@@ -788,7 +788,7 @@ reuse = [
 requires-dist = [{ name = "google-re2", specifier = ">=1.1.20251105" }]
 
 [package.metadata.requires-dev]
-ci-branching = [{ name = "netboxlabs-netbox-branching", specifier = "==1.2.4" }]
+ci-branching = [{ name = "netboxlabs-netbox-branching", specifier = "==1.2.5" }]
 ci-tests = [
     { name = "pytest", specifier = ">=9.0.2" },
     { name = "pytest-cov", specifier = ">=7.0" },
@@ -847,11 +847,11 @@ reuse = [{ name = "reuse", specifier = ">=6.2" }]
 
 [[package]]
 name = "netboxlabs-netbox-branching"
-version = "1.2.4"
+version = "1.2.5"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/3f/b9/bf7bf0dbdceafea6038aa0955a556103566360179ea1457d0e7aed1539f7/netboxlabs_netbox_branching-1.2.4.tar.gz", hash = "sha256:103c07148e8894cbaaa7d7f622d863c4369de0bb1fdb2c55d821169bb372b735", size = 120556, upload-time = "2026-11-20T18:36:02.438Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9b/21/0a9740760298a89ae1678a991a1dd3ba0872e4d9f601bad79ede075904af/netboxlabs_netbox_branching-1.2.5.tar.gz", hash = "sha256:18690dd5e5a88115686bb5d8310cc46059a6f31684b2429e7108e73147726027", size = 125430, upload-time = "2026-12-09T20:01:20.369Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/de/d1/1b6130021b0bed2ae9dc374636be2afc75c7ccfc25360f5162e82436b0d9/netboxlabs_netbox_branching-1.2.4-py3-none-any.whl", hash = "sha256:774a7feeb21b4f42950b99c8b6107108487ae7341154c0950224e8b66d3f2c17", size = 148758, upload-time = "2026-11-20T18:36:00.878Z" },
+    { url = "https://files.pythonhosted.org/packages/e7/5e/fea745710a48ac35557100fe4c839fdf4bb7d7100c8cfb632b5b03d5b4c6/netboxlabs_netbox_branching-1.2.5-py3-none-any.whl", hash = "sha256:ac82e2c7d392a26f3622295501eff39428e6f6d9572a30f74826c26be6a8fa37", size = 153399, upload-time = "2026-12-09T20:01:18.756Z" },
 ]
 
 [[package]]
